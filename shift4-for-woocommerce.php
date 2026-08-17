@@ -3,7 +3,7 @@
  * Plugin Name: Shift4 for WooCommerce
  * Requires Plugins: woocommerce
  * Description: WooCommerce payments via the Shift4 platform
- * Version: 1.0.14
+ * Version: 1.0.15
  * Plugin URI: https://dev.shift4.com/docs/plugins/woo-commerce/
  * Author: Shift4
  * Author URI: https://shift4.com/
@@ -12,7 +12,7 @@
  * Text Domain: shift4-for-woocommerce
  * Requires PHP: 8.0
  * Requires at least: 6.7
- * WC tested up to: 10.0.2
+ * WC tested up to: 11.0.1
  */
 
 if (!defined('ABSPATH')) exit;
